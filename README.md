@@ -6,5 +6,6 @@ Padrão de Projeto estrutural Decorator - Tipos de Aumento/Desconto (Decoradores
 
 Diagrama de Classes:
 
-<img width="1042" height="749" alt="image" src="https://github.com/user-attachments/assets/6bb5b292-ff32-4939-8c38-f168526063bb" />
+<img width="1076" height="728" alt="image" src="https://github.com/user-attachments/assets/9d981306-d267-498f-9e01-5007ab42793f" />
+
 
